@@ -1,0 +1,12 @@
+
+const colorBox = document.getElementById("color-box");
+const changeColorBtn = document.getElementById("change-color-btn")
+
+function changeColor() {
+    const R = Math.floor(Math.random() * 256);
+    const G = Math.floor(Math.random() * 256);
+    const B = Math.floor(Math.random() * 256);
+    changeColorBtn.style.backgroundColor = `rgb(${R}, ${G}, ${B})`
+}
+
+colorBox.addEventListener("click", changeColor)
